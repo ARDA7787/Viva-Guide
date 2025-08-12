@@ -1,0 +1,4 @@
+module ChillNYCPackageTests {
+    header "/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCPackageTests.build/ChillNYCPackageTests-Swift.h"
+    requires objc
+}

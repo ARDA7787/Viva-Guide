@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/arm64-apple-macosx/debug/ChillNYCPackageTests.build/master.swiftdeps"
+  },
+  "/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/arm64-apple-macosx/debug/ChillNYCPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/arm64-apple-macosx/debug/ChillNYCPackageTests.build/runner.d",
+    "object": "/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/arm64-apple-macosx/debug/ChillNYCPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/arm64-apple-macosx/debug/ChillNYCPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/arm64-apple-macosx/debug/ChillNYCPackageTests.build/runner.swiftdeps"
+  }
+}

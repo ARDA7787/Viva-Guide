@@ -1,0 +1,4 @@
+module ChillNYC {
+    header "/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYC.build/ChillNYC-Swift.h"
+    requires objc
+}

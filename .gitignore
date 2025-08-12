@@ -65,6 +65,7 @@ xcuserdata/
 *.xccheckout
 *.xcscmblueprint
 DerivedData/
+ .build/
 *.hmap
 *.ipa
 *.xcuserstate

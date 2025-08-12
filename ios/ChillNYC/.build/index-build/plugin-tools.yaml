@@ -1,0 +1,88 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "ChillNYC-arm64-apple-macosx15.0-debug.module": ["<ChillNYC-arm64-apple-macosx15.0-debug.module>"]
+  "ChillNYCPackageTests-arm64-apple-macosx15.0-debug.module": ["<ChillNYCPackageTests-arm64-apple-macosx15.0-debug.module>"]
+  "ChillNYCTests-arm64-apple-macosx15.0-debug.module": ["<ChillNYCTests-arm64-apple-macosx15.0-debug.module>"]
+  "PackageStructure": ["<PackageStructure>"]
+  "main": ["<ChillNYC-arm64-apple-macosx15.0-debug.module>"]
+  "test": ["<ChillNYC-arm64-apple-macosx15.0-debug.module>","<ChillNYCTests-arm64-apple-macosx15.0-debug.module>"]
+default: "main"
+nodes:
+  "/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/Sources/ChillNYC/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/Tests/ChillNYCTests/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+commands:
+  "/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYC.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/Sources/ChillNYC/ChillNYC.swift"]
+    outputs: ["/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYC.build/sources"]
+    description: "Write auxiliary file /Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYC.build/sources"
+
+  "/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCPackageTests.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCPackageTests.derived/runner.swift"]
+    outputs: ["/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCPackageTests.build/sources"]
+    description: "Write auxiliary file /Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCPackageTests.build/sources"
+
+  "/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCTests.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/Tests/ChillNYCTests/ChillNYCTests.swift"]
+    outputs: ["/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCTests.build/sources"]
+    description: "Write auxiliary file /Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCTests.build/sources"
+
+  "/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Library/Developer/CommandLineTools/usr/bin/swiftc"]
+    outputs: ["/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+
+  "<ChillNYC-arm64-apple-macosx15.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/Modules/ChillNYC.swiftmodule"]
+    outputs: ["<ChillNYC-arm64-apple-macosx15.0-debug.module>"]
+
+  "<ChillNYCPackageTests-arm64-apple-macosx15.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/Modules/ChillNYCPackageTests.swiftmodule"]
+    outputs: ["<ChillNYCPackageTests-arm64-apple-macosx15.0-debug.module>"]
+
+  "<ChillNYCTests-arm64-apple-macosx15.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/Modules/ChillNYCTests.swiftmodule"]
+    outputs: ["<ChillNYCTests-arm64-apple-macosx15.0-debug.module>"]
+
+  "C.ChillNYC-arm64-apple-macosx15.0-debug.module":
+    tool: shell
+    inputs: ["/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/Sources/ChillNYC/ChillNYC.swift","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYC.build/sources"]
+    outputs: ["/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/Modules/ChillNYC.swiftmodule"]
+    description: "Compiling Swift Module 'ChillNYC' (1 sources)"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-module-name","ChillNYC","-emit-dependencies","-emit-module","-emit-module-path","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/Modules/ChillNYC.swiftmodule","-output-file-map","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYC.build/output-file-map.json","-parse-as-library","-incremental","@/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYC.build/sources","-I","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx10.13","-enable-batch-mode","-index-store-path","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j8","-DSWIFT_PACKAGE","-DDEBUG","-module-cache-path","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-parse-as-library","-emit-objc-header","-emit-objc-header-path","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYC.build/ChillNYC-Swift.h","-swift-version","5","-Xfrontend","-experimental-lazy-typecheck","-Xfrontend","-experimental-skip-all-function-bodies","-Xfrontend","-experimental-allow-module-with-compiler-errors","-Xfrontend","-empty-abi-descriptor","-F","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g","-Xcc","-isysroot","-Xcc","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-Xcc","-fPIC","-Xcc","-g"]
+
+  "C.ChillNYCPackageTests-arm64-apple-macosx15.0-debug.module":
+    tool: shell
+    inputs: ["/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCPackageTests.derived/runner.swift","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/Modules/ChillNYCTests.swiftmodule","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCPackageTests.build/sources"]
+    outputs: ["/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/Modules/ChillNYCPackageTests.swiftmodule"]
+    description: "Compiling Swift Module 'ChillNYCPackageTests' (1 sources)"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-module-name","ChillNYCPackageTests","-emit-dependencies","-emit-module","-emit-module-path","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/Modules/ChillNYCPackageTests.swiftmodule","-output-file-map","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCPackageTests.build/output-file-map.json","-parse-as-library","-incremental","@/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCPackageTests.build/sources","-I","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx10.13","-enable-batch-mode","-index-store-path","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-Xfrontend","-enable-cross-import-overlays","-j8","-DSWIFT_PACKAGE","-DDEBUG","-module-cache-path","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-parse-as-library","-emit-objc-header","-emit-objc-header-path","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCPackageTests.build/ChillNYCPackageTests-Swift.h","-Xfrontend","-experimental-lazy-typecheck","-Xfrontend","-experimental-skip-all-function-bodies","-Xfrontend","-experimental-allow-module-with-compiler-errors","-Xfrontend","-empty-abi-descriptor","-F","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g","-Xcc","-isysroot","-Xcc","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-Xcc","-fPIC","-Xcc","-g"]
+
+  "C.ChillNYCTests-arm64-apple-macosx15.0-debug.module":
+    tool: shell
+    inputs: ["/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/Tests/ChillNYCTests/ChillNYCTests.swift","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/Modules/ChillNYC.swiftmodule","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCTests.build/sources"]
+    outputs: ["/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/Modules/ChillNYCTests.swiftmodule"]
+    description: "Compiling Swift Module 'ChillNYCTests' (1 sources)"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-module-name","ChillNYCTests","-emit-dependencies","-emit-module","-emit-module-path","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/Modules/ChillNYCTests.swiftmodule","-output-file-map","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCTests.build/output-file-map.json","-parse-as-library","-incremental","@/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ChillNYCTests.build/sources","-I","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx10.13","-enable-batch-mode","-index-store-path","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-Xfrontend","-enable-cross-import-overlays","-j8","-DSWIFT_PACKAGE","-DDEBUG","-module-cache-path","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/index-build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-parse-as-library","-swift-version","5","-Xfrontend","-experimental-lazy-typecheck","-Xfrontend","-experimental-skip-all-function-bodies","-Xfrontend","-experimental-allow-module-with-compiler-errors","-Xfrontend","-empty-abi-descriptor","-F","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g","-Xcc","-isysroot","-Xcc","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-Xcc","-fPIC","-Xcc","-g"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/Sources/ChillNYC/","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/Tests/ChillNYCTests/","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/Package.swift","/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

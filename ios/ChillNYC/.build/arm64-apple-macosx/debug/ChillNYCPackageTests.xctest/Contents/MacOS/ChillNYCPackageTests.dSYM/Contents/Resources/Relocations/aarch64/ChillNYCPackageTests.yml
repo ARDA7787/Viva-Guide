@@ -1,0 +1,50 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/nikhildonde/Downloads/neural_scrap/Viva-Guide/ios/ChillNYC/.build/arm64-apple-macosx/debug/ChillNYCPackageTests.xctest/Contents/MacOS/ChillNYCPackageTests'
+relocations:
+  - { offset: 0x15C744, size: 0x8, addend: 0x0, symName: '_$s8ChillNYCAAVABycfC', symObjAddr: 0x0, symBinAddr: 0x4D68, symSize: 0x4 }
+  - { offset: 0x15C795, size: 0x8, addend: 0x0, symName: '_$s8ChillNYCAAVMa', symObjAddr: 0x30, symBinAddr: 0x4D98, symSize: 0x14 }
+  - { offset: 0x15C7B0, size: 0x8, addend: 0x0, symName: '_$s8ChillNYCAAVABycfC', symObjAddr: 0x0, symBinAddr: 0x4D68, symSize: 0x4 }
+  - { offset: 0x15C7E2, size: 0x8, addend: 0x0, symName: '_$s8ChillNYCAAV5helloSSyF', symObjAddr: 0x4, symBinAddr: 0x4D6C, symSize: 0x2C }
+  - { offset: 0x15C898, size: 0x8, addend: 0x0, symName: '_$s20ChillNYCPackageTests6RunnerV14testingLibrary33_D7F7A323249B3AFF67F879C82B6047FCLLSSyFZ', symObjAddr: 0x0, symBinAddr: 0x4DAC, symSize: 0x21C }
+  - { offset: 0x15C98F, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x8A8, symBinAddr: 0x5654, symSize: 0x88 }
+  - { offset: 0x15C9AE, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledName, symObjAddr: 0x21C, symBinAddr: 0x4FC8, symSize: 0x6C }
+  - { offset: 0x15C9C2, size: 0x8, addend: 0x0, symName: '_$sSaySSGSayxGSlsWl', symObjAddr: 0x288, symBinAddr: 0x5034, symSize: 0x70 }
+  - { offset: 0x15C9D6, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledNameAbstract, symObjAddr: 0x2F8, symBinAddr: 0x50A4, symSize: 0x74 }
+  - { offset: 0x15C9EA, size: 0x8, addend: 0x0, symName: '_$ss16IndexingIteratorVySaySSGGWOh', symObjAddr: 0x36C, symBinAddr: 0x5118, symSize: 0x28 }
+  - { offset: 0x15CA1A, size: 0x8, addend: 0x0, symName: '_$sS2cMScAsWl', symObjAddr: 0x608, symBinAddr: 0x53B4, symSize: 0x70 }
+  - { offset: 0x15CA51, size: 0x8, addend: 0x0, symName: '_$sIetH_yts5Error_pIegHrzo_TR', symObjAddr: 0x930, symBinAddr: 0x56DC, symSize: 0x80 }
+  - { offset: 0x15CA8B, size: 0x8, addend: 0x0, symName: '_$sIetH_yts5Error_pIegHrzo_TRTQ0_', symObjAddr: 0x9B0, symBinAddr: 0x575C, symSize: 0x6C }
+  - { offset: 0x15CAED, size: 0x8, addend: 0x0, symName: '_$sIetH_yts5Error_pIegHrzo_TRTA', symObjAddr: 0xA44, symBinAddr: 0x57F0, symSize: 0xA4 }
+  - { offset: 0x15CB1D, size: 0x8, addend: 0x0, symName: '_$sIetH_yts5Error_pIegHrzo_TRTATQ0_', symObjAddr: 0xAE8, symBinAddr: 0x5894, symSize: 0x68 }
+  - { offset: 0x15CB6E, size: 0x8, addend: 0x0, symName: '_$s20ChillNYCPackageTests6RunnerVMa', symObjAddr: 0xB50, symBinAddr: 0x58FC, symSize: 0x14 }
+  - { offset: 0x15CBD8, size: 0x8, addend: 0x0, symName: '_$s20ChillNYCPackageTests6RunnerV14testingLibrary33_D7F7A323249B3AFF67F879C82B6047FCLLSSyFZ', symObjAddr: 0x0, symBinAddr: 0x4DAC, symSize: 0x21C }
+  - { offset: 0x15CC60, size: 0x8, addend: 0x0, symName: '_$s20ChillNYCPackageTests6RunnerV4mainyyYaFZ', symObjAddr: 0x394, symBinAddr: 0x5140, symSize: 0xAC }
+  - { offset: 0x15CCB7, size: 0x8, addend: 0x0, symName: '_$s20ChillNYCPackageTests6RunnerV4mainyyYaFZTY0_', symObjAddr: 0x440, symBinAddr: 0x51EC, symSize: 0x164 }
+  - { offset: 0x15CD27, size: 0x8, addend: 0x0, symName: '_$s20ChillNYCPackageTests6RunnerV4mainyyYaFZTQ1_', symObjAddr: 0x5A4, symBinAddr: 0x5350, symSize: 0x64 }
+  - { offset: 0x15CD98, size: 0x8, addend: 0x0, symName: '_$s20ChillNYCPackageTests6RunnerV5$mainyyYaFZ', symObjAddr: 0x678, symBinAddr: 0x5424, symSize: 0x8C }
+  - { offset: 0x15CDCB, size: 0x8, addend: 0x0, symName: '_$s20ChillNYCPackageTests6RunnerV5$mainyyYaFZTQ0_', symObjAddr: 0x704, symBinAddr: 0x54B0, symSize: 0x94 }
+  - { offset: 0x15CE28, size: 0x8, addend: 0x0, symName: '_$s20ChillNYCPackageTests6RunnerV5$mainyyYaFZTY1_', symObjAddr: 0x798, symBinAddr: 0x5544, symSize: 0x48 }
+  - { offset: 0x15CE5D, size: 0x8, addend: 0x0, symName: '_$s20ChillNYCPackageTests6RunnerVACycfC', symObjAddr: 0x7E0, symBinAddr: 0x558C, symSize: 0x4 }
+  - { offset: 0x15CE7F, size: 0x8, addend: 0x0, symName: _async_Main, symObjAddr: 0x7E4, symBinAddr: 0x5590, symSize: 0x74 }
+  - { offset: 0x15CEAA, size: 0x8, addend: 0x0, symName: _async_MainTQ0_, symObjAddr: 0x858, symBinAddr: 0x5604, symSize: 0x50 }
+  - { offset: 0x15CF52, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAAC9testHelloyyKF', symObjAddr: 0x0, symBinAddr: 0x5910, symSize: 0xC8 }
+  - { offset: 0x15D0A0, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAAC9testHelloyyKFSSyKXEfu_TA', symObjAddr: 0xFC, symBinAddr: 0x5A0C, symSize: 0x1C }
+  - { offset: 0x15D0B4, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAACMa', symObjAddr: 0x5A8, symBinAddr: 0x5E4C, symSize: 0x24 }
+  - { offset: 0x15D0C8, size: 0x8, addend: 0x0, symName: '_$s6XCTest14XCTAssertEqual___4file4lineyxyKXK_xyKXKSSyXKs12StaticStringVSutSQRzlFfA1_SSycfu_', symObjAddr: 0x5CC, symBinAddr: 0x5E70, symSize: 0x28 }
+  - { offset: 0x15D118, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAAC9testHelloyyKF', symObjAddr: 0x0, symBinAddr: 0x5910, symSize: 0xC8 }
+  - { offset: 0x15D157, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAAC9testHelloyyKFSSyKXEfu_', symObjAddr: 0xC8, symBinAddr: 0x59D8, symSize: 0x34 }
+  - { offset: 0x15D176, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAAC9testHelloyyKFSSyKXEfu0_', symObjAddr: 0x118, symBinAddr: 0x5A28, symSize: 0x4C }
+  - { offset: 0x15D1A0, size: 0x8, addend: 0x0, symName: '_$s6XCTest14XCTAssertEqual___4file4lineyxyKXK_xyKXKSSyXKs12StaticStringVSutSQRzlFfA1_', symObjAddr: 0x164, symBinAddr: 0x5A74, symSize: 0x1C }
+  - { offset: 0x15D1E8, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAAC9testHelloyyKFTo', symObjAddr: 0x180, symBinAddr: 0x5A90, symSize: 0x100 }
+  - { offset: 0x15D202, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAAC10invocationABSo12NSInvocationCSg_tcfC', symObjAddr: 0x2EC, symBinAddr: 0x5B90, symSize: 0x48 }
+  - { offset: 0x15D216, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAAC10invocationABSo12NSInvocationCSg_tcfc', symObjAddr: 0x334, symBinAddr: 0x5BD8, symSize: 0x7C }
+  - { offset: 0x15D25F, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAAC10invocationABSo12NSInvocationCSg_tcfcTo', symObjAddr: 0x3B0, symBinAddr: 0x5C54, symSize: 0x38 }
+  - { offset: 0x15D273, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAAC8selectorAB10ObjectiveC8SelectorV_tcfC', symObjAddr: 0x3E8, symBinAddr: 0x5C8C, symSize: 0x34 }
+  - { offset: 0x15D287, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAAC8selectorAB10ObjectiveC8SelectorV_tcfc', symObjAddr: 0x41C, symBinAddr: 0x5CC0, symSize: 0x78 }
+  - { offset: 0x15D2B8, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAAC8selectorAB10ObjectiveC8SelectorV_tcfcTo', symObjAddr: 0x494, symBinAddr: 0x5D38, symSize: 0x24 }
+  - { offset: 0x15D2CC, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAACABycfC', symObjAddr: 0x4B8, symBinAddr: 0x5D5C, symSize: 0x24 }
+  - { offset: 0x15D2E0, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAACABycfc', symObjAddr: 0x4DC, symBinAddr: 0x5D80, symSize: 0x64 }
+  - { offset: 0x15D304, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAACABycfcTo', symObjAddr: 0x540, symBinAddr: 0x5DE4, symSize: 0x20 }
+  - { offset: 0x15D318, size: 0x8, addend: 0x0, symName: '_$s13ChillNYCTestsAACfD', symObjAddr: 0x560, symBinAddr: 0x5E04, symSize: 0x48 }
+...
